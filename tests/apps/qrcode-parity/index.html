@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>qrcode.vue parity</title>
+    <style>
+      body { font-family: sans-serif; }
+      .pair { display: flex; gap: 24px; margin: 16px; }
+      .box { border: 1px solid #ccc; padding: 8px; }
+      img { image-rendering: pixelated; }
+    </style>
+  </head>
+  <body>
+    <div class="pair">
+      <div class="box" id="ref"></div>
+      <div class="box" id="cand"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

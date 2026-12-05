@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" id="multi-style-root">
+  <style media="screen">.m0 { fill: #ff0000; }</style>
+  <rect id="multi-style-rect" class="m0" x="0" y="0" width="120" height="80"/>
+  <style>.m1 { stroke: #00ff00; stroke-width: 4; fill: none; }</style>
+  <path id="multi-style-path" class="m1" d="M10 10h100v60H10z"/>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" id="simple-root">
+  <defs>
+    <linearGradient id="simple-gradient">
+      <stop offset="0" stop-color="#ff0000"/>
+      <stop offset="1" stop-color="#0000ff"/>
+    </linearGradient>
+  </defs>
+  <rect id="simple-bg" class="bg" x="0" y="0" width="120" height="80" fill="url(#simple-gradient)"/>
+  <path id="simple-path" class="shape" d="M10 10h100v60H10z" fill="none" stroke="#000000"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="80" viewBox="0 0 120 80" id="style-root">
+  <style>
+    .st0 { fill: #ff0000; }
+    .st1 { stroke: #00ff00; stroke-width: 4; fill: none; }
+  </style>
+  <rect id="style-rect" class="st0" x="0" y="0" width="120" height="80"/>
+  <path id="style-path" class="st1" d="M10 10h100v60H10z"/>
+</svg>
